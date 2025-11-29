@@ -1,0 +1,46 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(177, 192, 191);
+}
+.container {
+  background: greenyellow;
+  padding: 25px 20px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.79);
+}
+#screen {
+  width: 80%;
+  height: 40px;
+  border: none;
+  border-radius: 15px;
+  /* background: gray; */
+  color: black;
+}
+#result, #resultCat {
+    /* background-color: rgb(188, 209, 211); */
+    width:180px;
+}
+#height,
+#weight {
+  border: none;
+  padding: 5px;
+  /* background: gray; */
+}
+#bmi-div {
+  /* display: flex; */
+  flex-direction: column;
+  padding: 10px 15px;
+}
+#bmi-div input {
+  display: block;
+}
+#calculate{
+    border: none;
+    margin: 10px;
+}
